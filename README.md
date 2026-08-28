@@ -1,11 +1,9 @@
 # Hey, I'm Dmytro
 
-Java backend engineer with 2 years of production experience. I build microservices, work with Spring Boot and AWS daily, and care about things like encryption, data integrity, and clean APIs.
-
-Currently at Certainly as a Solutions Engineer, deploying AI systems for enterprise clients. Before that, built a multi-microservice pipeline from scratch handling encrypted data flows and CRM integrations.
+Solutions Engineer building production AI systems. I design and deploy LLM-based agents (tool calling, RAG, guardrails) and integrations for enterprise clients, mostly in Python. Background in backend engineering with Java and Spring Boot.
 
 ## Stack
-Java · Spring Boot · AWS · Docker · REST APIs · CI/CD · SQL · NoSQL · Linux
+Python, LLMs, RAG, AI Agents, MCP, FastAPI, OpenAI/Anthropic APIs.
 
 ## Projects
 - [black-box](https://github.com/DmytroHalai/black-box) — mutation generator and secure test execution engine
